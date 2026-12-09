@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ivkri1234567890-eng.github.io/nauchstandart/sitemap.xml
