@@ -3,3 +3,4 @@ Disallow:
 
 Sitemap: https://ivkri1234567890-eng.github.io/zamer-nn/sitemap.xml
 Sitemap: https://ivkri1234567890-eng.github.io/nauchstandart/sitemap.xml
+Sitemap: https://ivkri1234567890-eng.github.io/vita/sitemap.xml
