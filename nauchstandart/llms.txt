@@ -16,3 +16,4 @@
 ## Услуги
 - [Оформление статьи, библиографии, расчёт стоимости](https://ivkri1234567890-eng.github.io/nauchstandart/)
 - [Оформление научной статьи по ГОСТ, требования и цены](https://ivkri1234567890-eng.github.io/nauchstandart/oformlenie-nauchnoy-stati/)
+- [Бесплатный генератор библиографии: книга, статья, сайт; пример до/после](https://ivkri1234567890-eng.github.io/nauchstandart/bibliografiya-gost/)
