@@ -3,18 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>НаучСтандарт — оформление научных статей и документов по ГОСТ онлайн</title>
-<meta name="description" content="Редактура научных статей, оформление по ГОСТ от 1490 ₽, библиография, доклады и презентации. Дистанционно по России. Калькулятор стоимости.">
+<title>НаучСтандарт — оформление научных статей по ГОСТ онлайн</title>
+<meta name="description" content="Оформление готовой научной статьи по требованиям журналов ВАК, РИНЦ и Белого списка — от 2 490 ₽ до 12 стр. Список литературы от 990 ₽. Онлайн по России.">
+<meta name="robots" content="index,follow">
 <link rel="canonical" href="https://ivkri1234567890-eng.github.io/nauchstandart/">
-<meta property="og:title" content="НаучСтандарт — оформление и редактура">
-<meta property="og:description" content="Научные статьи, документы по ГОСТ и презентации онлайн по России">
+<meta property="og:title" content="НаучСтандарт — оформление научных статей по ГОСТ онлайн">
+<meta property="og:description" content="Оформление готовых статей по требованиям журналов ВАК, РИНЦ и Белого списка от 2 490 ₽. Дистанционно по России.">
 <meta property="og:url" content="https://ivkri1234567890-eng.github.io/nauchstandart/">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{
+<link rel="describedby" href="llms.txt">
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
+      "@type": "Organization",
       "@id": "https://ivkri1234567890-eng.github.io/nauchstandart/#organization",
       "name": "НаучСтандарт",
       "description": "Дистанционное техническое оформление и редактура авторских научных статей по требованиям выбранных журналов, включая журналы из перечня ВАК, РИНЦ, Белого списка и Scopus, документов по ГОСТ 7.32-2017 и ГОСТ Р 7.0.100-2018 (где применимы), докладов и презентаций.",
@@ -164,15 +167,14 @@
           {
             "@type": "Offer",
             "itemOffered": {
-              "@type": "Service",
-              "name": "Оформление научной статьи",
-              "description": "Вёрстка по требованиям журнала, до 12 страниц"
+              "@id": "https://ivkri1234567890-eng.github.io/nauchstandart/#article-formatting"
             },
             "priceSpecification": {
               "@type": "PriceSpecification",
               "minPrice": 2490,
               "priceCurrency": "RUB"
-            }
+            },
+            "@id": "https://ivkri1234567890-eng.github.io/nauchstandart/#article-formatting-offer"
           },
           {
             "@type": "Offer",
@@ -291,14 +293,34 @@
           }
         }
       ]
+    },
+    {
+      "@type": "Service",
+      "name": "Оформление научной статьи",
+      "description": "Вёрстка по требованиям журнала, до 12 страниц. Дистанционно по России. Цена и срок согласуются после оценки материалов и требований; публикация не гарантируется.",
+      "@id": "https://ivkri1234567890-eng.github.io/nauchstandart/#article-formatting",
+      "serviceType": "Техническое оформление авторской научной статьи",
+      "url": "https://ivkri1234567890-eng.github.io/nauchstandart/oformlenie-nauchnoy-stati/",
+      "provider": {
+        "@id": "https://ivkri1234567890-eng.github.io/nauchstandart/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Россия"
+      },
+      "offers": {
+        "@id": "https://ivkri1234567890-eng.github.io/nauchstandart/#article-formatting-offer"
+      }
     }
   ]
-}</script>
+}
+</script>
 </head>
 <body>
 <header>
 <a class="brand" href="#">Н<span>С</span> / НаучСтандарт</a>
 <nav>
+<a href="oformlenie-nauchnoy-stati/">Оформление статьи</a>
 <a href="#prices">Цены</a>
 <a href="#process">Как работаем</a>
 <a href="#faq">FAQ</a>
@@ -309,10 +331,10 @@
 <section class="hero">
 <div>
 <p class="eyebrow">РЕДАКТУРА • ОФОРМЛЕНИЕ • РОССИЯ</p>
-<h1>Ваш текст.<br>Безупречная <em>форма.</em>
-</h1>
+<h1>Оформление научных статей и списков литературы по ГОСТ</h1>
+<p><strong>Ваш текст. Безупречная форма.</strong></p>
 <p class="lead">Оформление научных статей по требованиям выбранных журналов, включая журналы из перечня ВАК, РИНЦ, Белого списка и Scopus; документов по ГОСТ, докладов и презентаций. Помогаем привести авторские материалы к требованиям вуза или журнала.</p>
-<a class="button gold" href="#calc">Рассчитать стоимость →</a> <a class="secondary" href="#prices">Смотреть прайс</a>
+<a class="button gold" href="#calc">Рассчитать стоимость →</a> <a class="secondary" href="oformlenie-nauchnoy-stati/">Оформление научной статьи</a>
 </div>
 <div class="paper" aria-label="Учебный пример библиографического описания">
 <div class="paperhead">БИБЛИОГРАФИЯ <span>01</span>
@@ -391,7 +413,7 @@
 <td>от 2 990 ₽</td>
 </tr>
 <tr>
-<th scope="row">Оформление научной статьи — <small>Вёрстка по требованиям журнала, до 12 страниц</small>
+<th scope="row"><a href="oformlenie-nauchnoy-stati/">Оформление научной статьи</a> — <small>Вёрстка по требованиям журнала, до 12 страниц</small>
 </th>
 <td>от 2 490 ₽</td>
 </tr>
@@ -411,17 +433,17 @@
 <p>Выберите услугу или пакет и срочность. Расчёт относится к указанному базовому объёму.</p>
 </div>
 <div>
-<fieldset class="calc-options"><legend>Услуга или пакет</legend><input class="service-radio" type="radio" name="service" id="svc-0" value="990" data-label="Список литературы" checked><label class="service-choice" for="svc-0">Список литературы — 990 ₽</label>
+<fieldset class="calc-options"><legend>Услуга или пакет</legend><input class="service-radio" type="radio" name="service" id="svc-0" value="990" data-label="Список литературы"><label class="service-choice" for="svc-0">Список литературы — 990 ₽</label>
 <input class="service-radio" type="radio" name="service" id="svc-1" value="1490" data-label="Базовый — оформление по ГОСТ"><label class="service-choice" for="svc-1">Базовый — оформление по ГОСТ — 1 490 ₽</label>
 <input class="service-radio" type="radio" name="service" id="svc-2" value="1990" data-label="Материалы для реферата"><label class="service-choice" for="svc-2">Материалы для реферата — 1 990 ₽</label>
 <input class="service-radio" type="radio" name="service" id="svc-3" value="1490" data-label="Доклад"><label class="service-choice" for="svc-3">Доклад — 1 490 ₽</label>
 <input class="service-radio" type="radio" name="service" id="svc-4" value="2990" data-label="Доклад и презентация"><label class="service-choice" for="svc-4">Доклад и презентация — 2 990 ₽</label>
 <input class="service-radio" type="radio" name="service" id="svc-5" value="1990" data-label="Оформление курсовой"><label class="service-choice" for="svc-5">Оформление курсовой — 1 990 ₽</label>
 <input class="service-radio" type="radio" name="service" id="svc-6" value="2990" data-label="Оформление диплома"><label class="service-choice" for="svc-6">Оформление диплома — 2 990 ₽</label>
-<input class="service-radio" type="radio" name="service" id="svc-7" value="2490" data-label="Оформление научной статьи"><label class="service-choice" for="svc-7">Оформление научной статьи — 2 490 ₽</label>
+<input class="service-radio" type="radio" name="service" id="svc-7" value="2490" data-label="Оформление научной статьи" checked><label class="service-choice" for="svc-7">Оформление научной статьи — 2 490 ₽</label>
 <input class="service-radio" type="radio" name="service" id="svc-8" value="2990" data-label="Редактирование статьи"><label class="service-choice" for="svc-8">Редактирование статьи — 2 990 ₽</label>
 <input class="service-radio" type="radio" name="service" id="svc-9" value="2990" data-label="Стандарт"><label class="service-choice" for="svc-9">Стандарт — 2 990 ₽</label>
-<input class="service-radio" type="radio" name="service" id="svc-10" value="4990" data-label="Научный"><label class="service-choice" for="svc-10">Научный — 4 990 ₽</label><input type="checkbox" id="urgent"><label class="check" for="urgent">Срочное выполнение (+50%)</label><div id="total" aria-live="polite"><span id="calc-price">990 ₽</span></div></fieldset>
+<input class="service-radio" type="radio" name="service" id="svc-10" value="4990" data-label="Научный"><label class="service-choice" for="svc-10">Научный — 4 990 ₽</label><input type="checkbox" id="urgent"><label class="check" for="urgent">Срочное выполнение (+50%)</label><div id="total" aria-live="polite"><span id="calc-price">2 490 ₽</span></div></fieldset>
 <p>Предварительная стоимость</p>
 <button class="button" id="copy">Скопировать заявку</button> <a class="button" id="send-wa" href="https://wa.me/79875569563">Отправить в WhatsApp</a> <a class="secondary" id="send-mail" href="mailto:iv.kri1234567890@gmail.com">Отправить на email</a>
 <p id="status" role="status">
