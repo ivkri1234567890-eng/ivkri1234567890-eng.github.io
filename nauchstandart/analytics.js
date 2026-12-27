@@ -57,7 +57,7 @@
     const el = e.target?.closest?.('a[href],button');
     if (!el || typeof window.ym !== 'function') return;
     const href = el.getAttribute('href') || '';
-    const direct = href==='tel:+79875569563'||/^mailto:iv\.kri1234567890@gmail\.com(?:\?|$)/i.test(href)||/^https:\/\/wa\.me\/79875569563(?:\?|$)/i.test(href)||/^https:\/\/t\.me\/\+79875569563(?:\?|$)/i.test(href)||el.dataset.contactAction==='max-direct';
+    const direct = href==='tel:+79875569563'||/^mailto:iv\.kri1234567890@gmail\.com(?:\?|$)/i.test(href)||/^https:\/\/wa\.me\/79875569563(?:\?|$)/i.test(href)||/^https:\/\/t\.me\/vkrivov(?:\?|$)/i.test(href)||href==='https://max.ru/u/f9LHodD0cOLucQD-HLAq6JA1fzRl3PX0_GNHksOz7NWZTSvRLfta0I-Rqj4';
     if (direct || el.id==='max-copy') window.ym(ID,'reachGoal','contact_click');
     else if (el.id==='copy') window.ym(ID,'reachGoal','request_copy');
     else if (href==='#max-contact') window.ym(ID,'reachGoal','max_info');

@@ -8,7 +8,7 @@ function update(){
  document.getElementById('total').classList.add('js-ready');
  r.value='НаучСтандарт: '+s.dataset.label+'\nОриентир: '+total+'\nСрочность: '+(u.checked?'да':'нет')+'\nОбъём, требования и срок: ';
  document.getElementById('send-wa').href='https://wa.me/79875569563?text='+encodeURIComponent(r.value);
- document.getElementById('send-tg').href='https://t.me/+79875569563?text='+encodeURIComponent(r.value);
+ document.getElementById('send-tg').href='https://t.me/vkrivov?text='+encodeURIComponent(r.value);
  document.getElementById('send-mail').href='mailto:iv.kri1234567890@gmail.com?subject='+encodeURIComponent('Заявка — НаучСтандарт')+'&body='+encodeURIComponent(r.value);
  feedback.textContent='';
 }
