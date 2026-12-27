@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel><title>PinStudio | Подготовка пинов</title><link>https://ivkri1234567890-eng.github.io/pinstudio/</link><description>Новости и материалы независимого планировщика PinStudio.</description><language>ru</language>
+<atom:link href="https://ivkri1234567890-eng.github.io/pinstudio/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>PinStudio: подготовка пинов и контент-план</title><link>https://ivkri1234567890-eng.github.io/pinstudio/</link><guid isPermaLink="false">pinstudio-intro-20261227-v1</guid><pubDate>Sun, 27 Dec 2026 07:30:00 GMT</pubDate><description>Собирайте черновики собственных пинов, готовьте заголовки и описания, планируйте публикации и экспортируйте подходящие записи в CSV. PinStudio — независимый инструмент с локальным хранением.</description><media:content url="https://ivkri1234567890-eng.github.io/pinstudio/PinStudio_intro.png" type="image/png" medium="image" width="1000" height="1500" fileSize="18313"/><enclosure url="https://ivkri1234567890-eng.github.io/pinstudio/PinStudio_intro.png" type="image/png" length="18313"/></item>
+</channel></rss>
