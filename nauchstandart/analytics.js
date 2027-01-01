@@ -6,6 +6,14 @@
   try { choice = localStorage.getItem(KEY); } catch (_) {}
   const cleanUrl = () => {
     const current = new URL(location.href), safe = new URL(current.origin + current.pathname);
+    // Only the fixed VK campaign tuple is allowed; partial or duplicate VK tags
+    // are not accepted. Preserve the existing Direct allowlist and yclid.
+    const vk = {'utm_source':'vk','utm_medium':'social','utm_campaign':'nauchstandart_vita'};
+    const exactVK = Object.entries(vk).every(([k,v]) => {
+      const all = current.searchParams.getAll(k);
+      return all.length === 1 && all[0] === v;
+    });
+    if (exactVK) for (const [k,v] of Object.entries(vk)) safe.searchParams.set(k,v);
     for (const [k,v] of current.searchParams) {
       if ((k === 'utm_source' && v === 'yandex') || (k === 'utm_medium' && v === 'cpc') ||
           (k === 'utm_campaign' && v === 'nauchstandart_search_test') ||
